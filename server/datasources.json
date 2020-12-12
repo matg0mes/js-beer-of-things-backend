@@ -1,0 +1,13 @@
+{
+  "mongodb": {
+    "host": "cluster0.jvnxz.mongodb.net",
+    "port": 0,
+    "url": "MONGODB_URL_REMOVIDA",
+    "database": "prod",
+    "password": "REMOVIDO",
+    "name": "mongodb",
+    "user": "Admin",
+    "useNewUrlParser": true,
+    "connector": "mongodb"
+  }
+}
