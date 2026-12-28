@@ -53,3 +53,11 @@ https://beer-of-things.rj.r.appspot.com/explorer
 Esse projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE.md) para mais detalhes.
 
 ---
+
+## Configuração
+
+A conexão com o banco vem da variável de ambiente `MONGODB_URL`:
+
+```sh
+MONGODB_URL="mongodb://localhost:27017/test" npm start
+```
